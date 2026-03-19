@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>待办清单</h1>
+
+        <div class="input-section">
+            <input type="text" id="taskInput" placeholder="输入新任务...">
+            <div class="tag-selector">
+                <button class="tag-btn" data-tag="bug">bug</button>
+                <button class="tag-btn active" data-tag="功能">功能</button>
+                <button class="tag-btn" data-tag="优化">优化</button>
+            </div>
+            <button id="addBtn">添加</button>
+        </div>
+
+        <ul id="taskList" class="task-list"></ul>
+
+        <div class="footer">
+            <span id="taskCount">0 个任务</span>
+            <button id="clearCompleted" class="clear-btn">清除已完成</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
